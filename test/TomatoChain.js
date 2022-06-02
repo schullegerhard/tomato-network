@@ -43,7 +43,7 @@ contract("TomatoChain",(accounts)=>{
         })
     })
 
-    context("with the two-step transfer scenario", async () => {
+    xcontext("with the two-step transfer scenario", async () => {
         xit("should approve and then transfer a product when the approved address calls transferFrom", async () => {
             // TODO: Test the two-step scenario.  The approved address calls transferFrom
         })
